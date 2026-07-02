@@ -1,0 +1,6 @@
+{
+  "name": "Unique Tours & Travels",
+  "description": "Unique Tours & Travels is a premium travel agency in Bidar, Karnataka. We offer flight booking, hotel reservations, car rentals, domestic & international holiday packages, and custom travel planning with seamless WhatsApp integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
